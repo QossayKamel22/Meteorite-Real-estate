@@ -990,3 +990,9 @@ html[data-lite="true"] .pin-ripple {
 html[data-lite="true"] .sh-glow {
   animation: none !important;
 }
+
+/* UAE 55 campaign band: a slow gold light across it and a few sparks rising. */
+.uae55-sheen { background: linear-gradient(100deg, transparent, rgba(233, 221, 122, 0.14), transparent); animation: uae55-sheen 7s ease-in-out 1.5s infinite; }
+@keyframes uae55-sheen { 0% { transform: translateX(0); } 60%, 100% { transform: translateX(520%); } }
+.uae55-spark { opacity: 0; animation: uae55-rise 5s ease-in infinite; }
+@keyframes uae55-rise { 0% { transform: translateY(0); opacity: 0; } 20% { opacity: 0.8; } 100% { transform: translateY(-120px); opacity: 0; } }

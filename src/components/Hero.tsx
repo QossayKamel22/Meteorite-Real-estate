@@ -18,6 +18,7 @@ import type { Testimonial } from "@/lib/testimonials-data";
 import type { HomepageContent } from "@/lib/homepage-content";
 import Particles from "@/components/Particles";
 import HeroReviews from "@/components/HeroReviews";
+import Uae55Promo from "@/components/Uae55Promo";
 import type { HeroImage } from "@/lib/hero-images-shared";
 
 const SLIDE_MS = 7000;
@@ -203,6 +204,9 @@ export default function Hero({
           <HeroReviews testimonials={testimonials} />
         </div>
       </div>
+
+      {/* One-week campaign band (UAE National Day). Renders only between its dates; see Uae55Promo. */}
+      <div className="relative -mt-12 sm:-mt-20 lg:-mt-28"><Uae55Promo /></div>
 
       <motion.div
         initial={{ opacity: 0 }}
